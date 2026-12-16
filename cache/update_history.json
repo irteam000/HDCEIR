@@ -4,686 +4,6 @@
     "title": "분기보고서 (2026.09)",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
     "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.605151+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.606528+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800183",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.606528+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.606831+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "[기재정정]타인에대한채무보증결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910900106",
-    "state": "REMOVED",
-    "detected_at": "2026-11-16T07:58:17.606831+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대마린엔진",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800366",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.628317+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.618569+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대마린엔진",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800366",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.628317+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800319",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800433",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800430",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "주주환원"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "기업설명회(IR)개최(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021800480",
-    "state": "UPDATED",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": [
-      "IR"
-    ]
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T07:58:17.635009+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.074257+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.074663+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800183",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.074663+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.074738+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.080385+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T08:40:17.088613+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.609017+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.609772+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800183",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.609772+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.609901+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.621255+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T09:19:22.637562+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.182712+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.183349+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "단일판매ㆍ공급계약체결              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800183",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.183349+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.183458+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.193085+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-16T16:00:46.206642+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
     "detected_at": "2026-11-16T23:20:24.978156+00:00",
     "tags": []
   },
@@ -19371,6 +18691,266 @@
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
     "state": "NEW",
     "detected_at": "2026-12-16T07:46:34.052585+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "두산밥캣",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800652",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.854404+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD건설기계",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.854585+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD건설기계",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801509",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.854585+00:00",
+    "tags": []
+  },
+  {
+    "company": "진성티이씨",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900086",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.854674+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801865",
+    "state": "UPDATED",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "기타경영사항(자율공시)              (배당기준일 관련 안내 )",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801715",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800288",
+    "state": "UPDATED",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "신규시설투자등              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.863165+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD한국조선해양",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800774",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.862328+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "신규시설투자등              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.863165+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801865",
+    "state": "UPDATED",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "기타경영사항(자율공시)              (배당기준일 관련 안내 )",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801715",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800288",
+    "state": "UPDATED",
+    "detected_at": "2026-12-16T20:04:52.864944+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대에너지솔루션",
+    "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800381",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.867373+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대",
+    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800787",
+    "state": "NEW",
+    "detected_at": "2026-12-16T20:04:52.869202+00:00",
     "tags": [
       "주주환원"
     ]
