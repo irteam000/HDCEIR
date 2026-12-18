@@ -1,581 +1,5 @@
 [
   {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.266697+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.267262+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.267382+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.275809+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T15:51:35.287614+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.712731+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.713470+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.713598+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.725460+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T16:49:23.741652+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.026226+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.026769+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.026868+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.035038+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T17:27:34.046370+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.264017+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.264582+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.264679+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.273208+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T18:22:24.285175+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.833101+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.833667+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.833768+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.841911+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T19:27:15.853354+00:00",
-    "tags": []
-  },
-  {
-    "company": "두산밥캣",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000726",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.585968+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.586576+00:00",
-    "tags": []
-  },
-  {
-    "company": "진성티이씨",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000008",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.586684+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000939",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.596120+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "분기보고서 (2026.09)",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "단일판매ㆍ공급계약체결(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800519",
-    "state": "NEW",
-    "detected_at": "2026-11-18T20:13:12.609606+00:00",
-    "tags": []
-  },
-  {
     "company": "HD건설기계",
     "title": "분기보고서 (2026.09)",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001470",
@@ -20467,6 +19891,176 @@
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
     "state": "NEW",
     "detected_at": "2026-12-18T15:18:01.991634+00:00",
+    "tags": []
+  },
+  {
+    "company": "두산밥캣",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800652",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.675086+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD건설기계",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.675261+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD건설기계",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801509",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.675261+00:00",
+    "tags": []
+  },
+  {
+    "company": "진성티이씨",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900086",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.675313+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.685615+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.685615+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "신규시설투자등              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.681054+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "신규시설투자등              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.681054+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "기타경영사항(자율공시)              (배당기준일 관련 안내 )",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801715",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.682848+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.685615+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
+    "state": "NEW",
+    "detected_at": "2026-12-18T22:16:58.685615+00:00",
     "tags": []
   }
 ]
