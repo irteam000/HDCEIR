@@ -20834,5 +20834,151 @@
     "state": "NEW",
     "detected_at": "2026-12-22T14:07:21.242363+00:00",
     "tags": []
+  },
+  {
+    "company": "두산밥캣",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800652",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.802157+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD건설기계",
+    "title": "단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.802308+00:00",
+    "tags": []
+  },
+  {
+    "company": "진성티이씨",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900086",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.802364+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.814119+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.814119+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000371",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "유상증자결정(종속회사의주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801891",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801896",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "타법인주식및출자증권취득결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801876",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "기타경영사항(자율공시)              (배당기준일 관련 안내 )",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801715",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.810840+00:00",
+    "tags": [
+      "주주환원"
+    ]
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.814119+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
+    "state": "NEW",
+    "detected_at": "2026-12-22T15:48:05.814119+00:00",
+    "tags": []
   }
 ]
