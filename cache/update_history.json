@@ -20808,5 +20808,29 @@
     "state": "NEW",
     "detected_at": "2026-12-25T10:25:59.849616+00:00",
     "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-25T11:04:38.225604+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD한국조선해양",
+    "title": "[기재정정]유형자산처분결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800474",
+    "state": "NEW",
+    "detected_at": "2026-12-25T11:04:38.219665+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-25T11:04:38.225604+00:00",
+    "tags": []
   }
 ]
