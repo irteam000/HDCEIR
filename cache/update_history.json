@@ -4,296 +4,6 @@
     "title": "최대주주등소유주식변동신고서              ",
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800338",
     "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.319178+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "주식소각결정              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026800543",
-    "state": "REMOVED",
-    "detected_at": "2026-11-26T14:18:27.319178+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026800273",
-    "state": "REMOVED",
-    "detected_at": "2026-11-26T14:18:27.319178+00:00",
-    "tags": [
-      "실적"
-    ]
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "대표이사(대표집행임원)변경(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800342",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "임시주주총회결과              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800334",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800800",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.326035+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "대표이사(대표집행임원)변경(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800342",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "임시주주총회결과              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800334",
-    "state": "NEW",
-    "detected_at": "2026-11-26T14:18:27.335691+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800338",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.782905+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "대표이사(대표집행임원)변경(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800342",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "임시주주총회결과              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800334",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD한국조선해양",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800800",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.791275+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800411",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "대표이사(대표집행임원)변경(안내공시)              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800342",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD현대중공업",
-    "title": "임시주주총회결과              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800334",
-    "state": "NEW",
-    "detected_at": "2026-11-26T15:05:28.803131+00:00",
-    "tags": []
-  },
-  {
-    "company": "HD건설기계",
-    "title": "최대주주등소유주식변동신고서              ",
-    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800338",
-    "state": "NEW",
     "detected_at": "2026-11-26T21:27:01.367108+00:00",
     "tags": []
   },
@@ -19963,6 +19673,62 @@
     "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
     "state": "NEW",
     "detected_at": "2026-12-26T13:58:24.245565+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-26T20:25:51.307695+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD한국조선해양",
+    "title": "[기재정정]유형자산처분결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800474",
+    "state": "NEW",
+    "detected_at": "2026-12-26T20:25:51.304057+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
+    "state": "REMOVED",
+    "detected_at": "2026-12-26T20:25:51.304559+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대마린솔루션",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
+    "state": "REMOVED",
+    "detected_at": "2026-12-26T20:25:51.305786+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대에너지솔루션",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800602",
+    "state": "REMOVED",
+    "detected_at": "2026-12-26T20:25:51.306716+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-26T20:25:51.307695+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "최대주주등소유주식변동신고서              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800279",
+    "state": "REMOVED",
+    "detected_at": "2026-12-26T20:25:51.307695+00:00",
     "tags": []
   }
 ]
