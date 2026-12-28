@@ -18202,5 +18202,61 @@
     "state": "NEW",
     "detected_at": "2026-12-28T02:29:32.056205+00:00",
     "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800598",
+    "state": "NEW",
+    "detected_at": "2026-12-28T08:48:09.104901+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801498",
+    "state": "UPDATED",
+    "detected_at": "2026-12-28T08:48:09.104901+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-28T08:48:09.110003+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD한국조선해양",
+    "title": "[기재정정]유형자산처분결정(자회사의 주요경영사항)              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800474",
+    "state": "NEW",
+    "detected_at": "2026-12-28T08:48:09.103991+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "타인에대한채무보증결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800598",
+    "state": "NEW",
+    "detected_at": "2026-12-28T08:48:09.104901+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대일렉트릭",
+    "title": "주주명부폐쇄기간또는기준일설정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801498",
+    "state": "UPDATED",
+    "detected_at": "2026-12-28T08:48:09.104901+00:00",
+    "tags": []
+  },
+  {
+    "company": "HD현대중공업",
+    "title": "[기재정정]유형자산처분결정              ",
+    "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+    "state": "NEW",
+    "detected_at": "2026-12-28T08:48:09.110003+00:00",
+    "tags": []
   }
 ]
